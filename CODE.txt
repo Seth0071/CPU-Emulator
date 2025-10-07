@@ -1,0 +1,5 @@
+SET A 2
+SET B 3
+ADD
+OUT A
+END

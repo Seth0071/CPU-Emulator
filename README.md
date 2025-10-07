@@ -1,1 +1,3 @@
-# CPU-Emulator
+# CPU Emulator
+
+Technik AG 25
